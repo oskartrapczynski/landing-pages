@@ -8,6 +8,8 @@
 
   URL: [https://wykominuj.pl](https://wykominuj.pl)
 
+  <img width="1465" height="745" alt="image" src="https://github.com/user-attachments/assets/cd3a7d32-be77-49b0-b78c-0c3ce1c0202b" />
+
   **Tech Stack**:
 
   * _Framework_: Astro 5
@@ -22,7 +24,9 @@
     Pogotowie Kominowe is a modern, responsive landing page for a 24/7 emergency chimney sweep service operating across several Polish regions. The platform provides users with immediate access to emergency contact details, a comprehensive list of professional services, and expert advice on common chimney-related issues.
 
   URL: [https://pogotowiekominowe.pl](https://pogotowiekominowe.pl)
-  
+
+  <img width="1466" height="755" alt="image" src="https://github.com/user-attachments/assets/5b39ad2a-f989-4bd3-a41d-0fe121b9083e" />
+
   **Tech Stack**:
   * **Framework**: Astro 5 (Static Site Generator)
   * **UI Library**: React 19
