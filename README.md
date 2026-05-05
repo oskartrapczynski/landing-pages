@@ -1,6 +1,6 @@
 # Below you can find landing pages developed by me
 
-1. wykominuj.pl
+## 1. wykominuj.pl
 
   **Project Description**: 
   
@@ -15,7 +15,7 @@
   * _Styling_: Tailwind CSS & SASS
   * _Components_: Radix UI & Lucide Icons
 
-2. Pogotowie kominowe
+## 2. Pogotowie kominowe
 
   **Project Description**:
 
